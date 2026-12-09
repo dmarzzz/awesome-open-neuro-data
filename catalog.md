@@ -60,6 +60,7 @@ Access legend: **open** (no gate) · **free-registration** · **data-use-agreeme
 | [NIMH Healthy Research Volunteer (ds005752)](https://openneuro.org/datasets/ds005752) | human | MRI / fMRI / MEG | BIDS (NIfTI) | ~712 GB | open (CC0) | [link](https://openneuro.org/datasets/ds005752) |
 | [MICA-MICs](https://portal.conp.ca/dataset?id=projects/mica-mics) | human | MRI / connectomes | BIDS (NIfTI) | ~70 GB | open (CC0) | [link](https://portal.conp.ca/dataset?id=projects/mica-mics) |
 | [BrainLat](https://www.synapse.org/Synapse:syn51549340) | human | MRI / fMRI / dMRI / EEG (clinical) | NIfTI, EEG, CSV | ~780 participants | free Synapse account | [link](https://doi.org/10.7303/syn51549340) |
+| [Natural Object Dataset fMRI (ds004496)](https://openneuro.org/datasets/ds004496) | human | fMRI (natural scenes) | BIDS | ~177 GB, 30 subj | open (CC0) | [link](https://openneuro.org/datasets/ds004496) |
 
 ## Human — EEG
 
@@ -123,6 +124,7 @@ Access legend: **open** (no gate) · **free-registration** · **data-use-agreeme
 | [HD-DOT Ball-Squeezing fNIRS (ds005930)](https://openneuro.org/datasets/ds005930) | human | fNIRS | BIDS + SNIRF | varies | open (CC0) | [link](https://openneuro.org/datasets/ds005930) |
 | [fNIRS Motion-Artifact (ds005929)](https://openneuro.org/datasets/ds005929) | human | fNIRS | BIDS + SNIRF | varies | open (CC0) | [link](https://openneuro.org/datasets/ds005929) |
 | [Finger-Tapping fNIRS (ds005776)](https://openneuro.org/datasets/ds005776) | human | fNIRS | BIDS + SNIRF | varies | open (CC0) | [link](https://openneuro.org/datasets/ds005776) |
+| [InterGenSynchrony (ds008192)](https://openneuro.org/datasets/ds008192) | human | fNIRS (hyperscanning dyads) | BIDS + SNIRF | ~2.8 GB | open (CC0) | [link](https://openneuro.org/datasets/ds008192) |
 | [AJILE12 (DANDI 000055)](https://dandiarchive.org/dandiset/000055) | human | iEEG/ECoG + pose | NWB | ~846 GB | open (CC BY 4.0) | [link](https://dandiarchive.org/dandiset/000055) |
 | [Human es-fMRI (ds002799)](https://openneuro.org/datasets/ds002799) | human | iEEG-stim + fMRI | BIDS | ~20 GB | open (CC0) | [link](https://openneuro.org/datasets/ds002799) |
 | [Energetic Costs of the Connectome (ds004513)](https://openneuro.org/datasets/ds004513) | human | PET (FDG) + fMRI | PET-BIDS | ~44 GB | open (CC0) | [link](https://openneuro.org/datasets/ds004513) |
@@ -183,6 +185,7 @@ Access legend: **open** (no gate) · **free-registration** · **data-use-agreeme
 |---|---|---|---|---|---|---|
 | [Handwriting BCI (Willett 2021)](https://datadryad.org/dataset/doi:10.5061/dryad.wh70rxwmv) | human | intracortical (motor cortex) | MATLAB | ~1.4 GB | open | [link](https://datadryad.org/dataset/doi:10.5061/dryad.wh70rxwmv) |
 | [Speech Neuroprosthesis BCI (Willett 2023)](https://datadryad.org/dataset/doi:10.5061/dryad.x69p8czpq) | human | intracortical (speech motor cortex) | MATLAB (.mat) | ~80 GB | open | [link](https://datadryad.org/dataset/doi:10.5061/dryad.x69p8czpq) |
+| [NeuralBench](https://facebookresearch.github.io/neuroai/stable/neuralbench/) | human | EEG / MEG / iEEG / fMRI / fNIRS (74 decoding tasks) | via `neuralbench` CLI from original hosts | varies | open (a few EEG sets: manual download) | [link](https://github.com/facebookresearch/neuroai/tree/main/neuralbench-repo) |
 
 ## Non-Human Primate
 
