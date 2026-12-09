@@ -409,6 +409,8 @@ Electron-microscopy reconstructions, wiring diagrams, and the services that quer
 - [AAL3 Atlas](https://www.gin.cnrs.fr/en/tools/aal/) - The widely used Automated Anatomical Labeling atlas (version 3), a macroscopic parcellation of the human brain in NIfTI, released under the GNU GPL.
 - [Schaefer / Yeo Parcellations](https://github.com/ThomasYeoLab/CBIG/tree/master/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal) - Resting-state functional-connectivity parcellations of the human cortex from 100 to 1000 parcels, derived from 1,489 subjects, in NIfTI, GIFTI, and CIFTI.
 - [Allen Mouse Brain Connectivity Atlas](https://connectivity.brain-map.org/) - A whole-brain mesoscale connectome of the mouse built from hundreds of anterograde AAV tracing experiments, freely accessible via web, API, and SDK.
+- [Lead-DBS Normative Connectomes](https://www.lead-dbs.org/helpsupport/knowledge-base/atlasesresources/normative-connectomes/) - Group-average structural and functional connectomes in MNI space, built for deep brain stimulation and lesion network mapping: structural tractography from 19, 169 (NKI-RS), 32 (MGH-USC HCP) and 85 Parkinson's (PPMI) subjects, plus a 1,000-subject GSP resting-state functional connectome. Direct downloads with no login (multi-GB zips), the GSP connectome via Harvard Dataverse.
+- [dTOR-985 Structural Connectome](https://doi.org/10.6084/m9.figshare.c.6844890.v1) - A normative whole-brain tractogram of ~12 million streamlines from 985 Human Connectome Project subjects (Elias et al. 2024), with full, half and quarter versions, 1 mm and 2 mm voxel-resampled connectomes, a 1,000-subject high-resolution FA template, and build scripts. Openly downloadable from figshare.
 
 ## Gene Expression & Transcriptomics
 

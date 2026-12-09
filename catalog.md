@@ -351,6 +351,8 @@ Access legend: **open** (no gate) · **free-registration** · **data-use-agreeme
 | [AAL3 Atlas](https://www.gin.cnrs.fr/en/tools/aal/) | human | parcellation | NIfTI | ~170 regions | open (GNU GPL) | [link](https://www.gin.cnrs.fr/en/tools/aal/) |
 | [Schaefer / Yeo Parcellations](https://github.com/ThomasYeoLab/CBIG/tree/master/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal) | human | parcellation | NIfTI, GIFTI, CIFTI | 100-1000 parcels | open | [link](https://github.com/ThomasYeoLab/CBIG/tree/master/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations) |
 | [Allen Mouse Brain Connectivity Atlas](https://connectivity.brain-map.org/) | mouse | connectivity (mesoscale) | image data, API/SDK | whole-brain, 100s of experiments | open | [link](https://connectivity.brain-map.org/) |
+| [Lead-DBS Normative Connectomes](https://www.lead-dbs.org/helpsupport/knowledge-base/atlasesresources/normative-connectomes/) | human | group structural + functional connectomes (MNI) | Lead-DBS .mat / zip | ~4.3 GB (MGH-USC 32) and up | open | [link](https://www.lead-dbs.org/helpsupport/knowledge-base/atlasesresources/normative-connectomes/) |
+| [dTOR-985 Structural Connectome](https://doi.org/10.6084/m9.figshare.c.6844890.v1) | human | normative tractography (985 HCP subj) | .trk, .mat, NIfTI | multi-GB | open | [link](https://doi.org/10.6084/m9.figshare.c.6844890.v1) |
 
 ## Gene Expression & Transcriptomics
 
