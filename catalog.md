@@ -246,6 +246,7 @@ Access legend: **open** (no gate) · **free-registration** · **data-use-agreeme
 | [CRCNS ssc-1 (barrel cortex 2P)](https://crcns.org/data-sets/ssc/ssc-1) | mouse | 2-photon | NERSC-hosted | varies | free-registration | [link](https://crcns.org/data-sets/ssc/ssc-1) |
 | [CRCNS ssc-2 (volumetric 2P)](https://crcns.org/data-sets/ssc/ssc-2) | mouse | 2-photon | NERSC-hosted | ~12,000 neurons/mouse | free-registration | [link](https://crcns.org/data-sets/ssc/ssc-2) |
 | [jGCaMP8 V1 (DANDI 000168)](https://dandiarchive.org/dandiset/000168) | mouse | 2-photon + cell-attached | NWB | ~1.38 TB | open (CC-BY-4.0) | [link](https://dandiarchive.org/dandiset/000168) |
+| [Multi-Area Cortical Calcium Imaging: Wake / Sleep / Anesthesia (RIKEN CBS)](https://doi.org/10.60178/cbs.20260708-001) | mouse | wide-field 2-photon + EEG/EMG | .mat (processed), TIFF (raw) | varies (~4k-10k neurons/session, 7 mice) | open (CC BY 4.0) | [link](https://doi.org/10.60178/cbs.20260708-001) |
 | [Whole-Brain fUS in Awake Mice](https://doi.org/10.5281/zenodo.4905862) | mouse | functional ultrasound | MATLAB (.mat) | ~731 MB | open (CC BY 4.0) | [link](https://zenodo.org/records/4905862) |
 | [fMOST Whole-Brain Mouse (Zeng Lab)](https://doi.org/10.1038/s41597-024-03761-8) | mouse | fMOST light microscopy + morphology | image volumes + SWC | TB-scale | open | [link](https://www.brainimagelibrary.org/) |
 
