@@ -100,6 +100,7 @@ General-purpose archives and platforms that host datasets across many labs, spec
 - [NIMH Healthy Research Volunteer Dataset (ds005752)](https://openneuro.org/datasets/ds005752) - Deeply phenotyped multimodal data from 251 healthy volunteers, combining structural/functional MRI and resting/task MEG with clinical and cognitive measures. Openly downloadable from OpenNeuro under CC0.
 - [MICA-MICs](https://portal.conp.ca/dataset?id=projects/mica-mics) - Raw and fully processed multimodal 3T MRI from 50 healthy adults (T1w, quantitative T1, diffusion, resting-state fMRI) with 18 pre-built connectomes across parcellation scales, in BIDS. Openly downloadable via the CONP portal under CC0.
 - [BrainLat](https://www.synapse.org/Synapse:syn51549340) - The Latin American Brain Health Institute multimodal dataset: anatomical MRI, resting-state fMRI, diffusion MRI, and high-density resting-state EEG from 780 participants across five Latin American countries, weighted toward neurodegenerative disease. Open via Synapse with a free account.
+- [Natural Object Dataset fMRI (ds004496)](https://openneuro.org/datasets/ds004496) - Large-scale fMRI from 30 participants viewing naturalistic ImageNet and COCO scenes, the fMRI arm of the multimodal NOD resource (EEG and MEG entries below), in BIDS (~177 GB). Openly downloadable from OpenNeuro under CC0.
 
 ### EEG
 
@@ -166,6 +167,7 @@ General-purpose archives and platforms that host datasets across many labs, spec
 - [HD-DOT Ball-Squeezing fNIRS (ds005930)](https://openneuro.org/datasets/ds005930) - A high-density diffuse optical tomography fNIRS dataset in BIDS and SNIRF. Openly downloadable from OpenNeuro under CC0.
 - [fNIRS Motion-Artifact (ds005929)](https://openneuro.org/datasets/ds005929) - An fNIRS dataset for characterizing and correcting motion artifacts, in BIDS and SNIRF. Openly downloadable from OpenNeuro under CC0.
 - [Electrical & Thermal Finger-Tapping fNIRS (ds005776)](https://openneuro.org/datasets/ds005776) - An fNIRS finger-tapping and stimulation dataset in BIDS and SNIRF. Openly downloadable from OpenNeuro under CC0.
+- [InterGenSynchrony (ds008192)](https://openneuro.org/datasets/ds008192) - Hyperscanning fNIRS from younger (18-35) and older (69+) adult dyads recorded together during social interaction, in BIDS and SNIRF (~2.8 GB). Openly downloadable from OpenNeuro under CC0.
 
 ### MR Spectroscopy
 
@@ -207,6 +209,7 @@ General-purpose archives and platforms that host datasets across many labs, spec
 
 - [Handwriting BCI (Willett et al. 2021)](https://datadryad.org/dataset/doi:10.5061/dryad.wh70rxwmv) - Intracortical motor-cortex recordings (two 96-electrode arrays) as a participant with paralysis attempted handwriting 1,000 sentences over 10.7 hours, the data behind high-performance handwriting brain-to-text. Openly downloadable from Dryad.
 - [Speech Neuroprosthesis BCI (Willett et al. 2023)](https://datadryad.org/dataset/doi:10.5061/dryad.x69p8czpq) - Intracortical neural activity from 256 electrodes during ~12,100 attempted-speech sentences, the dataset powering the Brain-to-Text Benchmark '24. Openly downloadable from Dryad.
+- [NeuralBench](https://facebookresearch.github.io/neuroai/stable/neuralbench/) - Meta FAIR's decoding benchmark built from public human recordings: 74 downstream tasks across EEG, MEG, iEEG, fMRI and fNIRS, with one evaluation protocol and leaderboards of 60 models, released alongside the Universal Brain Model (2026). Each task's datasets download from their original open hosts through the `neuralbench` CLI; a few EEG sets need a one-time manual download. Code under MIT.
 
 ## Non-Human Primate
 
@@ -435,6 +438,8 @@ The formats and toolkits that make the data above usable.
 - [Neurodata Without Borders (NWB)](https://www.nwb.org) - A standardized data format for cellular-resolution neurophysiology, used by DANDI and OpenScope. Bundles raw signals, processed data, and metadata in one self-describing file.
 - [OpenScope Databook](https://alleninstitute.github.io/openscope_databook/) - A collection of reproducible Jupyter notebooks for streaming, exploring, and analyzing OpenScope and other DANDI/NWB datasets.
 - [MapMyCells](https://brain-map.org/bkp/analyze/mapmycells) - A free Allen Institute web tool that assigns cell-type labels to your own single-cell or spatial transcriptomics data by mapping against whole-brain mouse and human reference taxonomies.
+- [Universal Brain Model](https://github.com/facebookresearch/universal-brain) - Meta FAIR's foundation model for human brain activity, pretrained on ~113k hours of EEG, MEG, iEEG, fMRI and fNIRS recordings and ranked first on every device of NeuralBench (2026). Pretrained weights on [Hugging Face](https://huggingface.co/facebook/universal-brain-base) (CC BY-NC 4.0), a [paper](https://github.com/facebookresearch/universal-brain/blob/main/paper/universal_brain_model.pdf), an [interactive demo](https://aidemos.atmeta.com/universal-brain/), and pretraining configs that list the datasets used. Code under MIT.
+- [NeuralFetch](https://github.com/facebookresearch/neuroai/tree/main/neuralfetch-repo) - Python download backends for 16 open neural-data hosts (DANDI, OpenNeuro, NEMAR, EEGDash, PhysioNet, OSF, Zenodo, Figshare, Dryad, GIN, Synapse, Hugging Face and more) plus BIDS loaders, used to fetch the public studies behind the Universal Brain Model. MIT licensed.
 
 ## Related Awesome Lists
 
